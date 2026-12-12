@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="cf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="45%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="cf-wipe" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#a5f3fc" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="cf-spark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square base -->
+  <rect x="24" y="24" width="464" height="464" rx="112" ry="112" fill="url(#cf-bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="108" ry="108" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="4" />
+
+  <!-- Outer photo frame -->
+  <rect x="108" y="124" width="296" height="264" rx="34" ry="34" fill="rgba(15,23,42,0.28)" stroke="#ffffff" stroke-width="18" />
+
+  <!-- Inner horizon / mountain silhouette -->
+  <path d="M134 344 L208 264 C216 255 230 255 238 265 L278 312 L314 276 C322 268 335 268 343 277 L378 318 L378 352 C378 361 371 368 362 368 L150 368 C141 368 134 361 134 352 Z" fill="rgba(255,255,255,0.28)" />
+
+  <!-- Sun / lens circle -->
+  <circle cx="192" cy="198" r="24" fill="rgba(255,255,255,0.88)" />
+
+  <!-- Diagonal "wiped clean" highlight beam -->
+  <path d="M126 370 L358 138 C365 131 377 131 384 138 C391 145 391 157 384 164 L152 396 C145 403 133 403 126 396 C119 389 119 377 126 370 Z" fill="url(#cf-wipe)" />
+
+  <!-- Four-point clarity sparkle -->
+  <path d="M372 92 L383 131 L422 142 L383 153 L372 192 L361 153 L322 142 L361 131 Z" fill="url(#cf-spark)" />
+  <circle cx="424" cy="96" r="8" fill="#a5f3fc" />
+</svg>
