@@ -35,7 +35,7 @@
 
 ## Features
 
-- **Background Remover & Object Eraser** — Remove photo backgrounds at full resolution, trace areas with a pen to erase or restore details before saving, or circle unwanted objects cleanly while keeping the rest of the photo intact.
+- **Background Remover & Object Eraser** — Remove photo backgrounds cleanly, trace areas or objects with the pen to detect and apply Erase or Restore, drag the Compare divider over the original image, Undo/Redo anytime, and export at full size or cropped.
 - **Watermark Removal & Review** — Erase logos, timestamps, and text from photos and videos using Rectangle, Brush, or Auto-detect, compare results at 2x zoom, and confirm before saving.
 - **Shape & Grid Image Crop** — Cut photos into preset ratios or shapes including circle, oval, rounded frame, diamond, heart, and star with adjustable grid overlays and transparent or colored backdrops.
 - **Batch Converters, Video Trimmer & Photo Enhancer** — Convert folders of photos or videos at once, enter custom frame rates, trim clips on a visual timeline with frame-by-frame arrow steps, and tune lighting and clarity with live split comparison.
@@ -50,9 +50,11 @@
 
 | Key | Action |
 | :---: | :--- |
+| **`Ctrl + Z`** | Undoes the last mark, cutout edit, crop move, or watermark stroke |
+| **`Ctrl + Y` / `Ctrl + Shift + Z`** | Redoes an undone edit across Background Remover, Object Eraser, Watermark Remover, and Image Crop |
 | **`Escape`** | Closes open dropdown menus, the navigation menu, Output Settings popup, preset editor, or review dialogs |
-| **`ArrowUp`** / **`ArrowDown`** | Moves selection focus inside dropdown menus and the navigation menu |
-| **`ArrowLeft`** / **`ArrowRight`** | Steps the active Trim Video handle backward or forward (`Shift` + arrow for larger steps) |
+| **`Arrow` Keys** | Moves the active Image Crop cutout, Watermark box, or Background crop box by 1 px (`Shift` + arrow = 10 px); navigates open dropdown and navigation menus |
+| **`ArrowLeft`** / **`ArrowRight`** | Steps the active Trim Video handle backward or forward (`Shift` + arrow for 1 ms) and slides Before / After comparison dividers |
 | **`Enter`** | Confirms a highlighted dropdown choice or saves a custom preset name |
 | **`Home`** / **`End`** | Jumps to the first or last entry in the top-left navigation menu |
 | **`Space`** | Opens the focused selector dropdown menu |
